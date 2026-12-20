@@ -1,5 +1,7 @@
 # Free Tools — Bot Telegram
 
+**Bahasa / Language:** [Bahasa Indonesia](README.md) · [English](README.en.md)
+
 [![Buka di Telegram](https://img.shields.io/badge/Telegram-%40freetools__app__bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/freetools_app_bot)
 
 **▶️ Coba botnya langsung: [https://t.me/freetools_app_bot](https://t.me/freetools_app_bot)**
