@@ -1,0 +1,15 @@
+[workspace]
+
+[package]
+name = "upscaler"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+ort = { version = "2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "api-31"] }
+
+[profile.release]
+lto = "thin"
+strip = true
+opt-level = 3
