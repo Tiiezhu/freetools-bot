@@ -59,5 +59,6 @@ lokal otomatis bila API tidak terkonfigurasi atau sedang tidak tersedia.
 - Semua URL unduhan divalidasi terhadap SSRF di URL awal, setiap redirect,
   dan kandidat hasil ekstraksi.
 
-© Tiiezhu. Semua hak dilindungi — repo ini untuk dilihat dan dipelajari;
-penggunaan ulang kode memerlukan izin pemilik.
+## Lisensi
+
+© 2026 Tiiezhu. Dirilis di bawah [Lisensi MIT](LICENSE).
