@@ -252,9 +252,15 @@ mod tests {
 
     #[test]
     fn redacts_bot_token_in_url() {
-        let raw = "error sending request for url (https://api.telegram.org/bot123456789:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw/sendMessage)";
-        let s = sanitize(raw);
-        assert!(!s.contains("AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw"), "{s}");
+        // Token palsu disusun saat runtime agar pola utuh tidak ada di source
+        // (menghindari false positive secret scanner).
+        let fake_secret = ["AAFake", "TokenFor", "Redaction", "TestOnly123"].concat();
+        let fake_token = format!("123456789:{fake_secret}");
+        let raw = format!(
+            "error sending request for url (https://api.telegram.org/bot{fake_token}/sendMessage)"
+        );
+        let s = sanitize(&raw);
+        assert!(!s.contains(&fake_secret), "{s}");
         assert!(s.contains("bot[REDACTED]"), "{s}");
     }
 
